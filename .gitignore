@@ -1,0 +1,19 @@
+# Build outputs & release packages
+/逸清理.exe
+/*.zip
+/SHA256.txt
+*.pdb
+
+# Local test executables, generated previews, logs & version archives
+/开发验证/*.exe
+/开发验证/*.png
+/开发验证/检查记录/
+/开发验证/界面预览/
+/开发验证/*1.*/
+*.log
+
+# IDE & Windows metadata
+.vs/
+*.user
+Thumbs.db
+desktop.ini
